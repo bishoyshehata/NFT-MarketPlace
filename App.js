@@ -1,6 +1,13 @@
 import { View, Text, StyleSheet, StatusBar } from "react-native";
 import { useFonts } from "expo-font";
-
+import WelcomeScreen from "./screens/welcome_screen";
+import HomeScreen from "./screens/home_screen";
+import NFTDetailsScreen from "./screens/nft_details_screen";
+import {
+  createStaticNavigation,
+  NavigationContainer,
+} from "@react-navigation/native";
+import { createNativeStackNavigator } from "@react-navigation/native-stack";
 const App = () => {
   const [fontsLoaded] = useFonts({
     "Inter-Bold": require("./assets/fonts/Inter-Bold.ttf"),
@@ -14,15 +21,26 @@ const App = () => {
     return null;
   }
 
-  return (
-    <View style={styles.container}>
-      <StatusBar barStyle="light-content" animated={true} />
+  const Stack = createNativeStackNavigator();
 
-      <Text style={styles.title}>NFT App</Text>
-    </View>
+  return (
+    <>
+      <StatusBar barStyle="light-content" animated={true} />
+      <NavigationContainer>
+        <Stack.Navigator
+          initialRouteName="Welcome"
+          screenOptions={{ headerShown: false }}
+        >
+          <Stack.Screen name="Welcome" component={WelcomeScreen}  />
+          <Stack.Screen name="Home" component={HomeScreen} />
+          <Stack.Screen name="NFTDetails" component={NFTDetailsScreen} />
+        </Stack.Navigator>
+      </NavigationContainer>
+    </>
   );
 };
 
+// styles
 const styles = StyleSheet.create({
   container: {
     flex: 1,

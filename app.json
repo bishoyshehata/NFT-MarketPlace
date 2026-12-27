@@ -1,19 +1,28 @@
 {
   "expo": {
     "name": "NTFMarketingApp",
-    "slug": "NTFMarketingApp",
+    "slug": "ntfmarketingapp",
     "version": "1.0.0",
     "orientation": "portrait",
     "scheme": "ntfmarketingapp",
     "userInterfaceStyle": "automatic",
+    "icon": "./assets/icon.png",
     "android": {
+      "package": "app.fikrasoft.ntfmarketingapp",
+      "versionCode": 1,
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE"
+        "backgroundColor": "#111827",
+        "foregroundImage": "./assets/adaptive-icon.png"
       },
       "predictiveBackGestureEnabled": false
     },
     "experiments": {
       "reactCompiler": true
+    },
+    "extra": {  
+      "eas": {
+        "projectId": "f81c5337-94d1-4663-89b1-0afcb34b4a33"
+      }
     }
   }
 }

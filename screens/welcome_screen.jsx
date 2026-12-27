@@ -115,9 +115,9 @@ const WelcomeScreen = () => {
       >
         <CustomButton
           title="Get Started"
-          onPress= {pressHandler}
-          styleText={styles.textButton}
-          buttonStyle={styles.button}
+          pressHandler={pressHandler}
+          stylesText={styles.textButton}
+          stylesButton={styles.button}
         />
       </Animated.View>
     </SafeAreaView>

@@ -115,7 +115,7 @@ const WelcomeScreen = () => {
       >
         <CustomButton
           title="Get Started"
-          pressHandler={pressHandler}
+          onPress= {pressHandler}
           styleText={styles.textButton}
           buttonStyle={styles.button}
         />

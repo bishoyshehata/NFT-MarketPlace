@@ -28,10 +28,10 @@ const App = () => {
       <StatusBar barStyle="light-content" animated={true} />
       <NavigationContainer>
         <Stack.Navigator
-          initialRouteName="Welcome"
+          initialRouteName="Home"
           screenOptions={{ headerShown: false }}
         >
-          <Stack.Screen name="Welcome" component={WelcomeScreen}  />
+          <Stack.Screen name="Welcome" component={WelcomeScreen} />
           <Stack.Screen name="Home" component={HomeScreen} />
           <Stack.Screen name="NFTDetails" component={NFTDetailsScreen} />
         </Stack.Navigator>

@@ -9,7 +9,7 @@
     "icon": "./assets/icon.png",
     "android": {
       "package": "app.fikrasoft.ntfmarketingapp",
-      "versionCode": 1,
+      "versionCode": 6,
       "adaptiveIcon": {
         "backgroundColor": "#111827",
         "foregroundImage": "./assets/adaptive-icon.png"

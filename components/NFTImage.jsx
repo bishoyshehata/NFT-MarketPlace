@@ -1,24 +1,24 @@
 import { View, StyleSheet, Image, StatusBar } from "react-native";
 import React from "react";
-import Button from "./custom_button";
 import { AntDesign, Feather } from "@expo/vector-icons";
 import { COLORS } from "../constants";
+import CustomButton from "./custom_button";
 
-const NFTImage = ({ image, imageStyles, love, arrow  , pressHandler}) => {
+const NFTImage = ({ image, imageStyles, love, arrow, pressHandler }) => {
   return (
     <View style={styles.container}>
       <Image source={image} style={imageStyles} resizeMode="cover" />
       {love && (
-        <Button
+        <CustomButton
           stylesButton={styles.buttonHeart}
           Icon={<AntDesign name="heart" size={20} color={COLORS.second} />}
         />
       )}
       {arrow && (
-        <Button
+        <CustomButton
           stylesButton={styles.buttonArrow}
           Icon={<Feather name="arrow-left" size={20} color={COLORS.second} />}
-          pressHandler={pressHandler && pressHandler} 
+          pressHandler={pressHandler && pressHandler}
         />
       )}
     </View>

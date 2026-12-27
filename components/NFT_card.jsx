@@ -15,7 +15,7 @@ import { useNavigation } from "@react-navigation/native";
 const NFTCard = ({ NFTData }) => {
   const navigation = useNavigation();
   const pressHandler = () => {
-    navigation.navigate("NFT-details", { NFTData });
+    navigation.navigate("NFTDetails", { NFTData });
   };
   return (
     <TouchableWithoutFeedback>

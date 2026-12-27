@@ -4,7 +4,7 @@ import { COLORS, FONTS, SIZES } from "../constants";
 import { Feather } from "@expo/vector-icons";
 import { MaterialCommunityIcons } from "@expo/vector-icons";
 import { AntDesign } from "@expo/vector-icons";
-import Button from "./custom_button";
+import CustomButton from "./custom_button";
 const NFTInfo = ({ comments, views, price, love }) => {
   return (
     <View style={styles.container}>
@@ -26,7 +26,7 @@ const NFTInfo = ({ comments, views, price, love }) => {
       </View>
       {love && (
         <View>
-          <Button
+          <CustomButton
             Icon={<AntDesign name="heart" size={18} color={COLORS.second} />}
             stylesButton={styles.buttonHeart}
           />

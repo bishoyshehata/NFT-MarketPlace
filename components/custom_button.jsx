@@ -1,6 +1,6 @@
 import { Text, TouchableOpacity, View } from 'react-native'
 
-const Button = ({ title , buttonStyle , onPress , icon , styleText , }) => {
+const CustomButton = ({ title , buttonStyle , onPress , icon , styleText , }) => {
 
 const RenderContentIconOrText = () => {
 
@@ -20,4 +20,4 @@ const RenderContentIconOrText = () => {
     )
   
 }
-export default Button
+export default CustomButton

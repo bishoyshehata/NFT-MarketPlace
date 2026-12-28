@@ -47,3 +47,7 @@ credentials.json
 credentials/
 *.jks
 *.keystore
+# hot-updater
+.env.hotupdater
+.hot-updater/output
+.hot-updater/log

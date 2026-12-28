@@ -1,3 +1,4 @@
+
 {
   "expo": {
     "name": "NTFMarketingApp",
@@ -7,6 +8,14 @@
     "scheme": "ntfmarketingapp",
     "userInterfaceStyle": "automatic",
     "icon": "./assets/icon.png",
+    "plugins": [
+      [
+        "@hot-updater/expo",
+        {
+          "channel": "production"
+        }
+      ]
+    ],
     "android": {
       "package": "app.fikrasoft.ntfmarketingapp",
       "versionCode": 6,
@@ -18,11 +27,6 @@
     },
     "experiments": {
       "reactCompiler": true
-    },
-    "extra": {  
-      "eas": {
-        "projectId": "f81c5337-94d1-4663-89b1-0afcb34b4a33"
-      }
     }
   }
 }

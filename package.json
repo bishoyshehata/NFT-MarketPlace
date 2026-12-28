@@ -4,6 +4,7 @@
   "main": "index.js",
   "dependencies": {
     "@expo/vector-icons": "^15.0.2",
+    "@hot-updater/react-native": "1.2.12",
     "@react-navigation/native-stack": "^7.22.0",
     "@shopify/flash-list": "~2.3.2",
     "expo": "~58.1.5",
@@ -19,5 +20,13 @@
     "ios": "expo run:ios",
     "web": "expo start --web"
   },
-  "private": true
+  "private": true,
+  "devDependencies": {
+    "@hot-updater/cloudflare": "1.2.12",
+    "@hot-updater/expo": "1.2.12",
+    "@hot-updater/supabase": "1.2.12",
+    "hot-updater": "1.2.12",
+    "typescript": "~6.0.3",
+    "wrangler": "^4.177.0"
+  }
 }

@@ -3,6 +3,7 @@ import { useFonts } from "expo-font";
 import WelcomeScreen from "./screens/welcome_screen";
 import HomeScreen from "./screens/home_screen";
 import NFTDetailsScreen from "./screens/nft_details_screen";
+import { hotUpdater } from "./hotUpdater";
 import {
   createStaticNavigation,
   NavigationContainer,
@@ -61,4 +62,6 @@ const styles = StyleSheet.create({
   },
 });
 
-export default App;
+export default hotUpdater.wrap({
+  updateStrategy: "appVersion",
+})(App);

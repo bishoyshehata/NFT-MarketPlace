@@ -1,0 +1,7 @@
+project_id = "__HOT_UPDATER_PROJECT_ID__"
+
+[db.seed]
+enabled = false
+
+[functions.hot-updater-v1]
+verify_jwt = false
